@@ -1,0 +1,7 @@
+Item_No,Description,Quantity,Unit,Unit_Price_USD,Line_Total_USD
+1,Materials & Hardware Upgrade,1,LS,1850.00,1850.00
+2,Licensed Trade Labor,12,Hrs,105.00,1260.00
+3,Permit Revision & Inspection Fee,1,LS,250.00,250.00
+,Direct Cost Subtotal,,,,3360.00
+,Overhead & Profit (15%),,,,504.00
+,THIS CHANGE ORDER TOTAL,,,,3864.00
